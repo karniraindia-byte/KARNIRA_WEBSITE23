@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KARNIRA — The Art of Indian Dressing</title>
+<link rel="icon" type="image/x-icon" href="assets/karnira-favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/karnira-favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/karnira-favicon-192.png">
+<link rel="apple-touch-icon" sizes="192x192" href="assets/karnira-favicon-192.png">
+<meta name="description" content="KARNIRA — luxury Indian fashion, crafted for the modern muse.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loader"><div class="loader-brand">KARNIRA</div><div class="loader-line"></div><small>THE ART OF INDIAN DRESSING</small></div>
+<div class="noise"></div><div class="orb orb1"></div><div class="orb orb2"></div>
+
+<header>
+  <a class="logo" href="#">KARNIRA<span>®</span></a>
+  <nav><a href="#shop">Shop</a><a href="#sarees">Sarees</a><a href="#story">Our Story</a><a href="#contact">Contact</a></nav>
+  <button class="bag" id="bagBtn">Bag <b id="bagCount">0</b></button>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-copy"><p class="eyebrow">KARNIRA / 2026 EDIT</p><h1>Tradition,<br><i>reimagined.</i></h1><p class="lead">Quiet luxury for the modern Indian wardrobe. Drapes, silhouettes and details designed to be remembered.</p><a class="btn" href="#shop">Explore the collection <span>↗</span></a></div>
+  <div class="hero-image"><img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1200&q=88" alt="Luxury Indian fashion editorial"></div>
+</section>
+
+<div class="ticker"><div>THE NEW INDIAN LUXURY · KARNIRA · THE NEW INDIAN LUXURY · KARNIRA · </div></div>
+
+<section id="shop" class="shop section catalog">
+ <div class="breadcrumb">Home <span>›</span> Collection</div>
+ <div class="section-head">
+   <div><p class="eyebrow">CURATED WARDROBE</p><h2>Kurtis</h2><p class="collection-note">Elegant everyday styles crafted for comfort &amp; grace.</p></div>
+   <div class="sort"><span>Sort by:</span><select id="sortSelect" aria-label="Sort products"><option value="new">Newest First</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option></select></div>
+ </div>
+ <div class="catalog-layout">
+   <aside class="filter-panel">
+     <div class="filter-title">Filters</div>
+     <div class="filter-group"><div class="filter-label">CATEGORY <span>⌃</span></div>
+       <button class="filter-check active" data-cat="all"><span>✓</span> All Collection <b>14</b></button>
+       <button class="filter-check" data-cat="kurti"><span></span> Kurtis <b>6</b></button>
+       <button class="filter-check" data-cat="saree"><span></span> Sarees <b>4</b></button>
+       <button class="filter-check" data-cat="suit"><span></span> Suits <b>2</b></button>
+       <button class="filter-check" data-cat="dress"><span></span> Dresses <b>2</b></button>
+     </div>
+     <div class="filter-group"><div class="filter-label">SIZE <span>⌃</span></div><div class="sizes"><button>S</button><button>M</button><button>L</button><button>XL</button><button>XXL</button></div></div>
+     <div class="filter-group"><div class="filter-label">PRICE <span>⌃</span></div><div class="price-range">₹540 — ₹1,499</div><div class="range-line"><i></i><i></i></div></div>
+     <div class="filter-group"><div class="filter-label">COLOR <span>⌃</span></div><div class="swatches"><i></i><i></i><i></i><i></i><i></i></div></div>
+     <button class="clear-filters" onclick="document.querySelector('[data-cat=&quot;all&quot;]').click()">↻ &nbsp; Clear Filters</button>
+   </aside>
+   <div class="products-wrap"><div id="products" class="grid"></div></div>
+ </div>
+</section>
+
+<section class="service-strip">
+  <div><strong>▣</strong><span><b>FREE SHIPPING</b>On orders above ₹999</span></div>
+  <div><strong>✦</strong><span><b>PREMIUM QUALITY</b>Finest fabrics &amp; stitching</span></div>
+  <div><strong>◇</strong><span><b>EASY RETURNS</b>Hassle free returns</span></div>
+  <div><strong>♢</strong><span><b>SECURE PAYMENT</b>100% secure checkout</span></div>
+  <div><strong>◉</strong><span><b>WHATSAPP SUPPORT</b>+91 96025 41207</span></div>
+</section>
+
+<section id="sarees" class="editorial section">
+ <div class="editorial-image"><img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=1200&q=88" alt="Dark studio saree editorial"></div>
+ <div class="editorial-copy"><p class="eyebrow">THE SAREE EDIT / 01</p><h2>Made for the<br><i>afterglow.</i></h2><p>Silhouettes with presence. Drapes with movement. A modern expression of Indian femininity, photographed in a dark editorial world.</p><a class="text-link" href="#shop" data-saree>Discover sarees →</a></div>
+</section>
+
+<section id="story" class="story section"><p class="eyebrow">THE HOUSE OF KARNIRA</p><h2>Less noise.<br><i>More presence.</i></h2><p>KARNIRA brings together Indian craft and contemporary restraint. Every edit is designed around timeless colour, fluid movement and the feeling of being beautifully yourself.</p></section>
+
+<section class="marquee"><span>CRAFTED IN INDIA · WORN EVERYWHERE · </span><span>CRAFTED IN INDIA · WORN EVERYWHERE · </span></section>
+
+<section class="newsletter section" id="contact"><p class="eyebrow">PRIVATE LIST</p><h2>Enter the world<br><i>of KARNIRA.</i></h2><div class="subscribe"><input id="email" type="email" placeholder="Your email address"><button id="sub">Join ↗</button></div></section>
+</main>
+
+<footer><div class="logo">KARNIRA<span>®</span></div><p>© 2026 KARNIRA. The art of Indian dressing.</p><div><a href="#">Instagram</a> · <a href="#">WhatsApp</a></div></footer>
+
+<aside id="cart"><div class="cart-head"><h3>Your Bag</h3><button id="close">×</button></div><div id="cartItems"></div><div class="cart-foot"><div><span>Total</span><strong id="total">₹0</strong></div><button id="checkout" class="btn full">Order on WhatsApp ↗</button></div></aside>
+<a class="wa-float" href="https://wa.me/919602541207" target="_blank" rel="noopener" aria-label="WhatsApp KARNIRA">◔</a>
+<div id="shade"></div>
+<script src="app.js"></script>
+</body></html>
